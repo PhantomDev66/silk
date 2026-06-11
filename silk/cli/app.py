@@ -50,6 +50,14 @@ def fetch(
             
         console.print(Markdown(page.markdown))
         
+        # Automatización para SPAs (Next.js, Nuxt, etc)
+        if page.embedded_data:
+            console.print("\n[bold yellow]✨ ¡Estado SPA Detectado Automáticamente![/bold yellow]")
+            for key, data in page.embedded_data.items():
+                console.print(f"📦 [cyan]{key}[/cyan] extraído sin ejecutar JavaScript.")
+            
+            console.print("\n[dim]Usa '--json' para ver el volcado completo de la base de datos de la SPA.[/dim]")
+            
     except Exception as e:
         console.print(f"[bold red]Error fetching {url}:[/bold red] {e}")
         raise typer.Exit(1)

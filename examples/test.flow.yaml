@@ -1,0 +1,6 @@
+name: Example Workflow
+context: chrome_linux
+steps:
+  - fetch: "https://example.com"
+  - assert:
+      - contains: "Example Domain"

@@ -1,0 +1,40 @@
+name: Silk Automated Flows
+
+on:
+  schedule:
+    # Run every day at midnight UTC
+    - cron: '0 0 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'flows/**.yaml'
+      - 'flows/**.yml'
+  workflow_dispatch:  # Allow manual trigger
+
+jobs:
+  run-flows:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          
+      - name: Install Silk
+        run: |
+          pip install -e .
+          
+      - name: Run all automated flows
+        run: |
+          # Find all YAML files in the flows directory and run them
+          mkdir -p flows
+          for flow in flows/*.yaml flows/*.yml; do
+            if [ -f "$flow" ]; then
+              echo "Running $flow..."
+              silk run "$flow"
+            fi
+          done

@@ -52,9 +52,9 @@ def fetch(
         
         # SPA Automation (Next.js, Nuxt, etc.)
         if page.embedded_data:
-            console.print("\n[bold yellow]✨ SPA State Automatically Detected![/bold yellow]")
+            console.print("\n[bold yellow]SPA State Automatically Detected![/bold yellow]")
             for key, data in page.embedded_data.items():
-                console.print(f"📦 [cyan]{key}[/cyan] extracted without executing JavaScript.")
+                console.print(f"[cyan]{key}[/cyan] extracted without executing JavaScript.")
             
             console.print("\n[dim]Use '--json' to view the full SPA embedded database dump.[/dim]")
             

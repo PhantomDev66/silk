@@ -28,9 +28,9 @@ async def main():
         print("No SPA embedded data found on this page.")
         return
 
-    print("✨ SPA State Automatically Detected!")
+    print("SPA State Automatically Detected!")
     for key, data in page.embedded_data.items():
-        print(f"\n📦 Payload: {key}")
+        print(f"\nPayload: {key}")
         
         # Let's preview the structure. Usually, it's a deep JSON dictionary.
         # We will format it nicely to show the top-level keys.

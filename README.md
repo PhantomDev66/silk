@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="80" height="80" alt="Silk Logo" style="display:none;">
-  <h1>🕸️ Silk</h1>
+  <h1>Silk</h1>
   <p><b>The Web, without the browser.</b></p>
   <p><i>A TLS-native web client and extraction engine engineered specifically for AI Agents.</i></p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 🚫 The Problem
+## The Problem
 
 If you're building an AI agent that needs to read the web, you have two options today:
 
@@ -28,22 +28,22 @@ Reliable, but terrible for automation at scale. It requires 300MB of Chromium, 2
 
 ---
 
-## ✨ Enter Silk
+## Enter Silk
 
 Silk is a web client that behaves exactly like a real browser at the network level (perfect TLS fingerprinting, HTTP/2 negotiation, valid header ordering, session management) **without launching a single browser process.** 
 
 By staying entirely at the TLS level, Silk gives you **a 90% bypass rate** on modern anti-bot infrastructure, executing in **< 0.5s** per request, and returning pristine, noise-free Markdown optimized for Large Language Models.
 
 ### Why you'll love it:
-- 🚀 **Zero Bloat:** Installs in seconds. No Chromium binaries. 
-- 🥷 **Invisble:** Impersonates modern Chrome, Firefox, and Safari at the cryptographic TLS layer.
-- 🧹 **LLM-Ready:** Automatically strips ads, navbars, and cookie banners, extracting only the raw content as clean Markdown.
-- 🤖 **MCP Native:** Ships with a built-in Model Context Protocol server. Plug it instantly into Claude Code, Cursor, or Windsurf.
-- 📜 **YAML Flow Engine:** Write complex login, navigation, and extraction pipelines using simple YAML files.
+- **Zero Bloat:** Installs in seconds. No Chromium binaries. 
+- **Invisible:** Impersonates modern Chrome, Firefox, and Safari at the cryptographic TLS layer.
+- **LLM-Ready:** Automatically strips ads, navbars, and cookie banners, extracting only the raw content as clean Markdown.
+- **MCP Native:** Ships with a built-in Model Context Protocol server. Plug it instantly into Claude Code, Cursor, or Windsurf.
+- **YAML Flow Engine:** Write complex login, navigation, and extraction pipelines using simple YAML files.
 
 ---
 
-## 📦 Installation
+## Installation
 
 ```bash
 pip install silk-web
@@ -51,7 +51,7 @@ pip install silk-web
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ### 1. Give your AI Agent superpowers (MCP Server)
 
@@ -100,7 +100,7 @@ if __name__ == "__main__":
 
 ---
 
-## ⚙️ Declarative YAML Flows (v0.2)
+## Declarative YAML Flows (v0.2)
 
 Don't write brittle scraping scripts. Silk features a native YAML engine to handle complex multi-step sessions:
 
@@ -120,7 +120,7 @@ silk run extract_pricing.yaml
 
 ---
 
-## 🛡️ Benchmark & Bypass Rates
+## Benchmark & Bypass Rates
 
 Silk currently achieves a **90% success rate** bypassing standard Cloudflare, Datadome, and Akamai TLS-fingerprinting checks natively. 
 
@@ -128,12 +128,12 @@ Silk currently achieves a **90% success rate** bypassing standard Cloudflare, Da
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 Silk is developed for **educational and research purposes only**. The authors and contributors are not responsible for any misuse of this tool, including but not limited to unauthorized data extraction, violating Terms of Service, or any other malicious activities. Use responsibly and respect the target servers.
 
 ---
 
-## 📄 License
+## License
 
 Silk is released under the MIT License. Built for the next generation of autonomous AI.

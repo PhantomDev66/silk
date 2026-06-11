@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" width="80" height="80" alt="Silk Logo" style="display:none;">
-  <h1>🕸️ Silk</h1>
+  <h1>Silk</h1>
   <p><b>La Web, sin el navegador.</b></p>
   <p><i>Un cliente web nativo-TLS y motor de extracción diseñado específicamente para Agentes de IA.</i></p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 🚫 El Problema
+## El Problema
 
 Si estás construyendo un agente de IA que necesita leer información de internet, hoy en día solo tienes dos opciones:
 
@@ -28,22 +28,22 @@ Confiable, pero terrible para automatizar a escala. Requiere descargar 300MB de 
 
 ---
 
-## ✨ Conoce Silk
+## Conoce Silk
 
 Silk es un cliente web que se comporta exactamente como un navegador real a nivel de red (fingerprinting TLS perfecto, negociación HTTP/2, orden de cabeceras válido, manejo de sesiones) **sin necesidad de lanzar un solo proceso de navegador.** 
 
 Al mantenerse puramente a nivel de la capa TLS, Silk te brinda **una tasa de éxito del 90%** evadiendo la infraestructura anti-bot moderna, ejecutándose en **< 0.5s** por petición, y retornando un Markdown prístino y libre de ruido optimizado específicamente para Modelos de Lenguaje Grandes (LLMs).
 
 ### Por qué te encantará:
-- 🚀 **Cero Peso Extra:** Se instala en segundos. Sin binarios de Chromium.
-- 🥷 **Invisible:** Falsifica la identidad de Chrome, Firefox y Safari modernos directamente en la capa criptográfica TLS.
-- 🧹 **Listo para LLMs:** Elimina automáticamente anuncios, barras de navegación y banners de cookies, extrayendo únicamente el contenido en Markdown limpio.
-- 🤖 **Nativo en MCP:** Incluye un servidor Model Context Protocol integrado. Conéctalo al instante en Claude Code, Cursor o Windsurf.
-- 📜 **Motor de Flujos YAML:** Escribe pipelines complejos de login, navegación y extracción usando simples archivos YAML.
+- **Cero Peso Extra:** Se instala en segundos. Sin binarios de Chromium.
+- **Invisible:** Falsifica la identidad de Chrome, Firefox y Safari modernos directamente en la capa criptográfica TLS.
+- **Listo para LLMs:** Elimina automáticamente anuncios, barras de navegación y banners de cookies, extrayendo únicamente el contenido en Markdown limpio.
+- **Nativo en MCP:** Incluye un servidor Model Context Protocol integrado. Conéctalo al instante en Claude Code, Cursor o Windsurf.
+- **Motor de Flujos YAML:** Escribe pipelines complejos de login, navegación y extracción usando simples archivos YAML.
 
 ---
 
-## 📦 Instalación
+## Instalación
 
 ```bash
 pip install silk-web
@@ -51,7 +51,7 @@ pip install silk-web
 
 ---
 
-## 🚀 Inicio Rápido
+## Inicio Rápido
 
 ### 1. Dale superpoderes a tu Agente IA (Servidor MCP)
 
@@ -100,7 +100,7 @@ if __name__ == "__main__":
 
 ---
 
-## ⚙️ Flujos Declarativos en YAML (v0.2)
+## Flujos Declarativos en YAML (v0.2)
 
 No escribas scripts de scraping frágiles. Silk incluye un motor YAML nativo para manejar sesiones multi-paso complejas:
 
@@ -120,7 +120,7 @@ silk run extract_pricing.yaml
 
 ---
 
-## 🛡️ Benchmarks y Tasa de Evasión
+## Benchmarks y Tasa de Evasión
 
 Actualmente, Silk alcanza un **90% de éxito** evadiendo nativamente los bloqueos estándar de huella TLS de Cloudflare, Datadome y Akamai. 
 
@@ -128,12 +128,12 @@ Actualmente, Silk alcanza un **90% de éxito** evadiendo nativamente los bloqueo
 
 ---
 
-## ⚠️ Aviso Legal
+## Aviso Legal
 
 Silk ha sido desarrollado **exclusivamente con fines educativos y de investigación**. Los autores y colaboradores no se hacen responsables por el mal uso de esta herramienta, incluyendo, entre otros, la extracción de datos no autorizada, la violación de Términos de Servicio o cualquier otra actividad maliciosa. Úsala de forma responsable y respeta los servidores objetivo.
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Silk está publicado bajo la Licencia MIT. Construido para la próxima generación de IA autónoma.
